@@ -8,7 +8,7 @@ require (
 	go.podman.io/image/v5 v5.42.1
 	go.yaml.in/yaml/v4 v4.0.0
 	golang.org/x/net v0.64.0
-	golang.org/x/sys v0.50.0
+	golang.org/x/sys v0.51.0
 	k8s.io/apimachinery v0.37.4
 	k8s.io/client-go v0.37.4
 )
