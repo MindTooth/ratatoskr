@@ -1,7 +1,7 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
 
-  "extends": ["github>MindTooth/renovate-default-preset"],
+  "extends": ["github>MindTooth/renovate-config"],
 
   "enabledManagers": ["dockerfile", "github-actions", "gomod", "npm"],
 
